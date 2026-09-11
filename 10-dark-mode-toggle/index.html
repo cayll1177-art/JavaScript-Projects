@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina - Dynamic Theme Matrix & Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-mesh"></div>
+
+  <a href="../index.html" class="back-link">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Back to Projects</span>
+  </a>
+
+  <div class="dashboard-layout">
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <div class="brand">
+        <div class="brand-logo">✨</div>
+        <span class="brand-name">Lumina UI</span>
+      </div>
+
+      <!-- Theme Switcher Controls -->
+      <div class="theme-controller">
+        <div class="theme-mode-tabs">
+          <button class="mode-btn" data-theme-val="light" title="Light Theme">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <span>Light</span>
+          </button>
+          <button class="mode-btn active" data-theme-val="dark" title="Dark Theme">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <span>Dark</span>
+          </button>
+          <button class="mode-btn" data-theme-val="system" title="System Match">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <span>System</span>
+          </button>
+        </div>
+
+        <!-- Animated Floating Morph Toggle Button -->
+        <button class="morph-toggle-btn" id="morph-toggle-btn" aria-label="Toggle Theme">
+          <div class="sun-moon-icon" id="sun-moon-icon">
+            <div class="circle"></div>
+            <div class="crescent-overlay"></div>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="dashboard-grid">
+      <!-- Metric Cards -->
+      <section class="metrics-row">
+        <div class="metric-card">
+          <div class="m-head">
+            <span class="m-title">Total Balance</span>
+            <span class="trend-badge positive">+14.2%</span>
+          </div>
+          <div class="m-value">$48,250.00</div>
+          <div class="m-sub">Updated 5 minutes ago</div>
+        </div>
+
+        <div class="metric-card">
+          <div class="m-head">
+            <span class="m-title">Monthly Revenue</span>
+            <span class="trend-badge positive">+8.4%</span>
+          </div>
+          <div class="m-value">$12,480.00</div>
+          <div class="m-sub">124 new subscriptions</div>
+        </div>
+
+        <div class="metric-card">
+          <div class="m-head">
+            <span class="m-title">Active Projects</span>
+            <span class="trend-badge neutral">Active</span>
+          </div>
+          <div class="m-value">15 / 15</div>
+          <div class="m-sub">100% completion pace</div>
+        </div>
+      </section>
+
+      <!-- Analytics Showcase Card -->
+      <section class="content-panel analytics-panel">
+        <div class="panel-header">
+          <div>
+            <h3>Performance Matrix</h3>
+            <p class="panel-desc">Real-time theme responsive vector graph visualization</p>
+          </div>
+          <div class="time-pills">
+            <button class="t-pill active">Day</button>
+            <button class="t-pill">Week</button>
+            <button class="t-pill">Month</button>
+          </div>
+        </div>
+
+        <!-- Simulated Bar Chart -->
+        <div class="chart-container">
+          <div class="bar-group">
+            <div class="bar" style="--height: 45%;"></div>
+            <span class="bar-lbl">Mon</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar" style="--height: 70%;"></div>
+            <span class="bar-lbl">Tue</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar" style="--height: 90%;"></div>
+            <span class="bar-lbl">Wed</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar active" style="--height: 80%;"></div>
+            <span class="bar-lbl">Thu</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar" style="--height: 60%;"></div>
+            <span class="bar-lbl">Fri</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar" style="--height: 75%;"></div>
+            <span class="bar-lbl">Sat</span>
+          </div>
+          <div class="bar-group">
+            <div class="bar" style="--height: 95%;"></div>
+            <span class="bar-lbl">Sun</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Side Profile & Interactive Controls -->
+      <section class="content-panel side-panel">
+        <div class="profile-card">
+          <div class="avatar">👨‍💻</div>
+          <div class="profile-info">
+            <h4>Alex Rivera</h4>
+            <span class="role-badge">Lead Architect</span>
+          </div>
+        </div>
+
+        <div class="ui-tokens-preview">
+          <h4>CSS Theme Tokens</h4>
+          <div class="token-row">
+            <span class="token-name">--bg-primary</span>
+            <span class="color-sample bg-sample"></span>
+          </div>
+          <div class="token-row">
+            <span class="token-name">--card-surface</span>
+            <span class="color-sample surface-sample"></span>
+          </div>
+          <div class="token-row">
+            <span class="token-name">--accent-color</span>
+            <span class="color-sample accent-sample"></span>
+          </div>
+        </div>
+
+        <div class="interactive-sample">
+          <button class="sample-btn primary">Primary Action</button>
+          <button class="sample-btn secondary">Secondary</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

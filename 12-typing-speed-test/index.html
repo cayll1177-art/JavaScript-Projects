@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VelocityType - Speed & Accuracy Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <a href="../index.html" class="back-link">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Back to Projects</span>
+  </a>
+
+  <main class="test-container">
+    <!-- Top Configuration Bar -->
+    <header class="config-bar">
+      <!-- Mode selectors -->
+      <div class="pill-group">
+        <button class="config-pill active" data-type="words">Words</button>
+        <button class="config-pill" data-type="code">Code</button>
+        <button class="config-pill" data-type="quote">Quote</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Duration selectors -->
+      <div class="pill-group">
+        <button class="time-pill active" data-time="15">15s</button>
+        <button class="time-pill" data-time="30">30s</button>
+        <button class="time-pill" data-time="60">60s</button>
+      </div>
+
+      <div class="best-score-badge">
+        <span>PB:</span> <strong id="pb-wpm">0 WPM</strong>
+      </div>
+    </header>
+
+    <!-- Live Telemetry Bar -->
+    <div class="live-telemetry">
+      <div class="telemetry-item">
+        <span class="t-label">Time</span>
+        <span class="t-val" id="time-display">15</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="t-label">WPM</span>
+        <span class="t-val accent" id="wpm-display">0</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="t-label">Accuracy</span>
+        <span class="t-val" id="acc-display">100%</span>
+      </div>
+      <div class="telemetry-item">
+        <span class="t-label">Errors</span>
+        <span class="t-val error" id="errors-display">0</span>
+      </div>
+    </div>
+
+    <!-- Main Typing Words Arena -->
+    <div class="typing-box" id="typing-box">
+      <input type="text" id="hidden-input" class="hidden-input" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <div class="words-wrapper" id="words-wrapper">
+        <!-- Rendered letters injected via script.js -->
+      </div>
+    </div>
+
+    <!-- Bottom Restart Hint -->
+    <footer class="test-footer">
+      <button class="restart-btn" id="restart-btn" title="Restart Test">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+        <span>Restart Test</span>
+      </button>
+      <span class="key-hint">Click text or press any key to focus & start typing</span>
+    </footer>
+  </main>
+
+  <!-- Results Modal -->
+  <div class="modal-overlay" id="results-modal">
+    <div class="results-card">
+      <div class="results-header">
+        <span class="result-badge">⚡ Test Finished</span>
+        <h2>Performance Breakdown</h2>
+      </div>
+
+      <div class="results-metrics">
+        <div class="r-metric highlight">
+          <span class="r-val" id="res-wpm">0</span>
+          <span class="r-lbl">WPM</span>
+        </div>
+        <div class="r-metric">
+          <span class="r-val" id="res-acc">0%</span>
+          <span class="r-lbl">Accuracy</span>
+        </div>
+        <div class="r-metric">
+          <span class="r-val" id="res-cpm">0</span>
+          <span class="r-lbl">CPM</span>
+        </div>
+        <div class="r-metric">
+          <span class="r-val" id="res-errors">0</span>
+          <span class="r-lbl">Errors</span>
+        </div>
+      </div>
+
+      <button class="modal-retry-btn" id="modal-retry-btn">
+        <span>Try Again</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

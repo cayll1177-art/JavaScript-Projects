@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChronoAge - Precision Age & Lifespan Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mesh-bg"></div>
+
+  <a href="../index.html" class="back-link">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Back to Projects</span>
+  </a>
+
+  <main class="age-card">
+    <header class="card-header">
+      <div class="header-icon">⏳</div>
+      <div>
+        <h1>ChronoAge</h1>
+        <p class="subtitle">Precision Chronological Age & Life Journey</p>
+      </div>
+    </header>
+
+    <!-- Date Picker Form -->
+    <div class="input-container">
+      <label for="dob-input">Select Your Date of Birth</label>
+      <div class="input-row">
+        <input type="date" id="dob-input" class="date-field">
+        <button id="calc-btn" class="calc-btn">
+          <span>Calculate</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+      <span class="error-text" id="error-msg"></span>
+    </div>
+
+    <!-- Results Section (Revealed on Calc) -->
+    <div class="results-wrapper" id="results-wrapper">
+      <!-- Primary 3-Card Grid: Years, Months, Days -->
+      <div class="primary-metrics">
+        <div class="metric-card year-card">
+          <span class="number-val" id="res-years">0</span>
+          <span class="unit-label">Years</span>
+        </div>
+        <div class="metric-card month-card">
+          <span class="number-val" id="res-months">0</span>
+          <span class="unit-label">Months</span>
+        </div>
+        <div class="metric-card day-card">
+          <span class="number-val" id="res-days">0</span>
+          <span class="unit-label">Days</span>
+        </div>
+      </div>
+
+      <!-- Life Milestones & Highlights -->
+      <div class="highlights-grid">
+        <div class="highlight-item">
+          <div class="icon">🎂</div>
+          <div>
+            <div class="h-label">Next Birthday</div>
+            <div class="h-val" id="next-bday-countdown">In -- days</div>
+          </div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="icon">✨</div>
+          <div>
+            <div class="h-label">Zodiac Sign</div>
+            <div class="h-val" id="zodiac-sign">--</div>
+          </div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="icon">🗓️</div>
+          <div>
+            <div class="h-label">Born On</div>
+            <div class="h-val" id="birth-weekday">--</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Deep Totals -->
+      <div class="totals-ribbon">
+        <div class="total-stat">
+          <span class="val" id="total-days">0</span>
+          <span class="lbl">Total Days</span>
+        </div>
+        <div class="total-stat">
+          <span class="val" id="total-hours">0</span>
+          <span class="lbl">Total Hours</span>
+        </div>
+        <div class="total-stat">
+          <span class="val" id="total-minutes">0</span>
+          <span class="lbl">Total Minutes</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

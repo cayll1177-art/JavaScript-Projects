@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Guess - Number Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <a href="../index.html" class="back-link">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Back to Projects</span>
+  </a>
+
+  <main class="game-container">
+    <header class="game-header">
+      <div class="header-icon">🎯</div>
+      <h1>Quantum Guess</h1>
+      <p class="subtitle">Can your intuition crack the mystery number?</p>
+    </header>
+
+    <!-- Difficulty Selector Tabs -->
+    <div class="difficulty-tabs">
+      <button class="diff-btn" data-diff="easy">Easy (1-50)</button>
+      <button class="diff-btn active" data-diff="medium">Medium (1-100)</button>
+      <button class="diff-btn" data-diff="hard">Hard (1-200)</button>
+    </div>
+
+    <!-- Status Bar: Attempts remaining & High Score -->
+    <div class="stats-bar">
+      <div class="stat-pill">
+        <span class="pill-label">Attempts:</span>
+        <span class="pill-val" id="attempts-left">7</span>
+      </div>
+      <div class="stat-pill">
+        <span class="pill-label">Best Score:</span>
+        <span class="pill-val" id="best-score">--</span>
+      </div>
+    </div>
+
+    <!-- Proximity Radar Display -->
+    <div class="radar-box" id="radar-box">
+      <div class="radar-icon" id="radar-icon">🔮</div>
+      <div class="radar-feedback" id="radar-feedback">Pick a number between 1 and 100</div>
+      <div class="proximity-indicator" id="proximity-indicator">
+        <div class="proximity-bar" id="proximity-bar"></div>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <form class="guess-form" id="guess-form">
+      <div class="input-wrap">
+        <input 
+          type="number" 
+          id="guess-input" 
+          placeholder="Enter your guess..." 
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="submit-guess-btn" id="guess-btn">
+          <span>Guess</span>
+        </button>
+      </div>
+    </form>
+
+    <!-- Previous Guesses Grid -->
+    <div class="history-section">
+      <span class="history-label">Previous Guesses:</span>
+      <div class="guess-chips" id="guess-chips">
+        <span class="no-chips">No guesses yet</span>
+      </div>
+    </div>
+
+    <!-- Game Over / Victory Screen (Modal/Overlay) -->
+    <div class="game-overlay" id="game-overlay">
+      <div class="overlay-card">
+        <div class="overlay-icon" id="overlay-icon">🏆</div>
+        <h2 id="overlay-title">Mission Accomplished!</h2>
+        <p id="overlay-desc">You guessed the mystery number in 4 attempts.</p>
+        <button class="play-again-btn" id="play-again-btn">Play Again</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Matrix 15</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="hub-style.css">
+</head>
+
+<body>
+  <div class="glow-orb orb-top"></div>
+  <div class="glow-orb orb-bottom"></div>
+
+  <div class="hub-container">
+    <!-- Hero Header -->
+    <header class="hub-hero">
+      <div class="hero-top-row">
+        <div class="suite-badge">
+          <span class="pulse-dot"></span>
+          <span>15 Dedicated Projects • 100% Vanilla JS</span>
+        </div>
+
+        <button class="theme-btn" id="theme-btn" aria-label="Toggle Theme">
+          <div class="theme-icon-box">
+            <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </div>
+        </button>
+      </div>
+
+      <h1 class="hero-title">
+        The Ultimate <span class="gradient-text">JavaScript</span> Suite
+      </h1>
+      <p class="hero-subtitle">
+        15 meticulously engineered, modern web applications built from scratch with pure Vanilla JavaScript, modern CSS3
+        Glassmorphism, and responsive UX design.
+      </p>
+
+      <!-- Metrics Row -->
+      <div class="metrics-ribbon">
+        <div class="m-card">
+          <span class="m-num">15</span>
+          <span class="m-desc">Complete Projects</span>
+        </div>
+        <div class="m-card">
+          <span class="m-num">3</span>
+          <span class="m-desc">Mastery Tiers</span>
+        </div>
+        <div class="m-card">
+          <span class="m-num">0</span>
+          <span class="m-desc">External NPM Bloat</span>
+        </div>
+        <div class="m-card">
+          <span class="m-num">100%</span>
+          <span class="m-desc">Standalone Folders</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Toolbar: Search & Level Tabs -->
+    <div class="filter-toolbar">
+      <div class="level-tabs">
+        <button class="tab-btn active" data-level="all">All Projects (15)</button>
+        <button class="tab-btn" data-level="beginner">Beginner (5)</button>
+        <button class="tab-btn" data-level="intermediate">Intermediate (5)</button>
+        <button class="tab-btn" data-level="advanced">Advanced (5)</button>
+      </div>
+
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="hub-search" placeholder="Search by name, feature, or tech...">
+      </div>
+    </div>
+
+    <!-- 15 Projects Grid -->
+    <div class="projects-grid" id="projects-grid">
+      <!-- Injected via hub-script.js -->
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      <span class="empty-emoji">🔍</span>
+      <h3>No matching projects found</h3>
+      <p>Try searching for a different keyword or switch categories.</p>
+    </div>
+
+    <!-- Hub Footer -->
+    <footer class="hub-footer">
+      <p>Built with ❤️ using Vanilla JavaScript, HTML5 & CSS3. Each project is fully contained in its own directory.</p>
+    </footer>
+  </div>
+
+  <script src="hub-script.js"></script>
+</body>
+
+</html>

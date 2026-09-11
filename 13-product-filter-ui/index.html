@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroStore - Premium Tech & Setup Catalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="mesh-glow"></div>
+
+  <a href="../index.html" class="back-link">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    <span>Back to Projects</span>
+  </a>
+
+  <!-- Top Cart Action -->
+  <button class="cart-trigger-btn" id="cart-toggle-btn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+    <span>Cart (<span id="cart-count">0</span>)</span>
+  </button>
+
+  <div class="store-layout">
+    <!-- Sidebar Filter Panel -->
+    <aside class="filters-sidebar">
+      <div class="sidebar-header">
+        <h3>Filters</h3>
+        <button id="reset-filters-btn" class="reset-btn">Reset</button>
+      </div>
+
+      <!-- Search Filter -->
+      <div class="filter-group">
+        <label for="search-input">Search Catalog</label>
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="search-input" placeholder="Keyword, brand...">
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div class="filter-group">
+        <label>Categories</label>
+        <div class="cat-list">
+          <button class="cat-item active" data-cat="all">All Products</button>
+          <button class="cat-item" data-cat="audio">🎧 Audio & Sound</button>
+          <button class="cat-item" data-cat="wearables">⌚ Smart Wearables</button>
+          <button class="cat-item" data-cat="desk">🖥️ Desk Setup</button>
+          <button class="cat-item" data-cat="gaming">🎮 Gaming Gear</button>
+        </div>
+      </div>
+
+      <!-- Price Range Slider -->
+      <div class="filter-group">
+        <div class="slider-header">
+          <label for="price-slider">Max Price</label>
+          <span class="price-val" id="price-val">$800</span>
+        </div>
+        <input type="range" id="price-slider" min="50" max="1000" step="25" value="800" class="range-slider">
+      </div>
+
+      <!-- Minimum Rating -->
+      <div class="filter-group">
+        <label>Minimum Rating</label>
+        <select id="rating-select" class="custom-select">
+          <option value="0">All Ratings</option>
+          <option value="4.0">⭐ 4.0 & above</option>
+          <option value="4.5">⭐ 4.5 & above</option>
+          <option value="4.8">⭐ 4.8 & above</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- Main Products Area -->
+    <main class="catalog-main">
+      <!-- Toolbar: Count, Active Tags, Sort By -->
+      <div class="catalog-toolbar">
+        <div>
+          <h2>Tech & Lifestyle Gear</h2>
+          <span class="results-count" id="results-count">Showing 10 products</span>
+        </div>
+
+        <div class="sort-wrap">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select" class="custom-select">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Active Filter Tags -->
+      <div class="active-tags-row" id="active-tags-row">
+        <!-- Injected via script.js -->
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="product-grid" id="product-grid">
+        <!-- Injected via script.js -->
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-catalog" id="empty-catalog">
+        <span class="empty-icon">📦</span>
+        <h3>No products match your criteria</h3>
+        <p>Try clearing filters or adjusting price range.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="close-cart-btn" id="close-cart-btn">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="empty-cart">Your cart is empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="total-price" id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="quickview-modal">
+    <div class="modal-card">
+      <button class="close-modal" id="close-quickview">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="Product">
+      </div>
+      <div class="modal-details">
+        <span class="m-cat" id="modal-cat">Category</span>
+        <h2 id="modal-title">Product Title</h2>
+        <div class="m-rating" id="modal-rating">⭐ 4.8 (120 reviews)</div>
+        <p class="m-desc" id="modal-desc">Description</p>
+        <div class="m-price" id="modal-price">$299.00</div>
+        <button class="add-to-cart-btn" id="modal-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
