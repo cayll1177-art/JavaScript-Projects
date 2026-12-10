@@ -5,7 +5,8 @@ const PLAYLIST = [
     artist: "Synthwave Dreams • Aurora Sound",
     duration: 204, // seconds
     color: "#8b5cf6",
-    cover: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80",
+    "Neon Raindrops" → "雨夜霓虹"
+"Tokyo Nights • Ambient Chill" → "东京夜 • 环境音"
     chords: [220, 261.63, 329.63, 392.00] // A minor 7th
   },
   {
