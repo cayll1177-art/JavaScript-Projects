@@ -1,33 +1,32 @@
 // Aurora Beat - Music Player Engine & Web Audio Synthesizer
 const PLAYLIST = [
   {
-    title: "Cyber City Horizons",
-    artist: "Synthwave Dreams • Aurora Sound",
+    title: "城市霓虹",
+    artist: "合成波 • 午夜电台",
     duration: 204, // seconds
     color: "#8b5cf6",
-    "Neon Raindrops" → "雨夜霓虹"
-"Tokyo Nights • Ambient Chill" → "东京夜 • 环境音"
+    cover: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80",
     chords: [220, 261.63, 329.63, 392.00] // A minor 7th
   },
   {
-    title: "Celestial Drift",
-    artist: "Cosmic Chill • Nebula Lofi",
+    title: "星空漫步",
+    artist: "宇宙 Chill • 星云",
     duration: 185,
     color: "#06b6d4",
     cover: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
     chords: [174.61, 220, 261.63, 329.63] // F Major 7th
   },
   {
-    title: "Neon Raindrops",
-    artist: "Tokyo Nights • Ambient Chill",
+    title: "雨夜霓虹",
+    artist: "东京夜 • 环境音",
     duration: 220,
     color: "#ec4899",
     cover: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&auto=format&fit=crop&q=80",
     chords: [196.00, 246.94, 293.66, 369.99] // G Major 7th
   },
   {
-    title: "Midnight Lo-Fi Coffee",
-    artist: "Study Beats • Warm Vinyl",
+    title: "午夜咖啡",
+    artist: "学习节拍 • 暖黑胶",
     duration: 195,
     color: "#f59e0b",
     cover: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&auto=format&fit=crop&q=80",
